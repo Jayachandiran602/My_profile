@@ -1,0 +1,161 @@
+body{
+background: #F9F8F6
+}
+
+
+.name{
+color:#0992C2;
+font-family: "Rancho", cursive;
+text-align:center;
+margin-top:150px;
+margin-right:900px
+}
+
+
+.background_image{
+width:1270px;
+height:250px;
+position: relative;
+}
+
+
+.my_image{
+width: 250px;
+height: 250px;
+border-radius: 50%;
+top: 150px;
+left: 40px;
+position: absolute;
+object-fit: cover;
+object-position:top;
+display: block;
+margin: 0 auto;
+border: 4px solid #0992C2;
+}
+
+
+.roles{
+font-family: "Rancho", cursive;
+color:black;
+font-size:30px;
+margin-top:-200px;
+margin-left:400px;
+}
+
+
+.summary{
+font-family: "Rancho", cursive;
+color:Grey;
+margin-left: 400px;
+margin-right: 0;
+width: 65%;
+}
+
+.heading{
+margin-left:400px;
+font-family: "Rancho", cursive;
+}
+
+.title{
+margin-left:100px;
+font-family: "Rancho", cursive;
+
+}
+
+.skill_box {
+    display: inline-flex;
+    font-family: "Rancho", cursive;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: grey;
+}
+
+.skill_box:hover .skill_icon,
+.skill_box:hover .skill_text {
+    transform: scale(1.15);
+    transition: 0.2s ease;
+}
+
+.skill_icon {
+    width: 40px;
+    transition: 0.2s ease;
+}
+
+.skill_text {
+    color: grey;
+    transition: 0.2s ease;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.skill_box::after {
+    content: "|";
+    margin-left: 15px;
+    color: grey;
+}
+
+.skill_box:last-child::after {
+    content: "";
+}
+
+
+.degree{
+margin-left:100px;
+font-family: "Rancho", cursive;
+color:Grey;
+}
+
+.bold{
+font-family: "Rancho", cursive;
+font-weight: bold;
+color: Black;
+}
+
+.normal{
+font-weight: normal;
+color:Grey;
+}
+
+.link{
+color:#0992C2;
+}
+.space{
+margin-bottom: 50px;
+}
+
+.git_link {
+    margin-top: 40px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Rancho", cursive;
+    font-size: 15px;
+    color: grey;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+    margin-left:50px;
+}
+
+.git_link:hover {
+    transform: scale(1.10);
+}
+
+.git_link img {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.2s ease;
+}
+
+.git_link:hover img {
+    transform: scale(1.10);
+}
+
+
+
